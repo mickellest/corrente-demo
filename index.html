@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicicletas Corrente | Si es Corrente ¡Es Buena!</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <p>🎉 ¡Adquiere tu bicicleta en cuotas con nuestro sistema FICO o Cashea! <a href="#financiamiento">Saber más</a></p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="https://tienda.bicicletascorrente.com/wp-content/uploads/2024/12/Logo-Landing-600x101.webp" alt="Corrente Logo" class="logo-img">
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#contacto" class="btn btn-outline">Contacto</a>
+                <a href="#modelos" class="btn btn-primary">Ver Catálogo <i data-lucide="arrow-right" class="icon-sm"></i></a>
+            </div>
+
+            <button class="menu-btn" id="menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <!-- Video Background -->
+        <div class="hero-video-wrapper">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://bicicletascorrente.com/wp-content/uploads/2025/03/Promo1.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="badget-text fade-up">Fabricantes Directos en Venezuela</span>
+            <h1 class="fade-up delay-1">LA BICICLETA QUE <br><span class="text-highlight">VENEZUELA MERECE</span></h1>
+            <p class="hero-subtitle fade-up delay-2">Diseñadas para la ciudad y la montaña. Calidad premium, 2 años de garantía real y facilidades de pago.</p>
+            <div class="hero-buttons fade-up delay-3">
+                <a href="#modelos" class="btn btn-primary btn-lg">Explorar Modelos Especiales</a>
+                <a href="#financiamiento" class="btn btn-glass btn-lg"><i data-lucide="credit-card"></i> Paga en Cuotas</a>
+            </div>
+            
+            <div class="trust-indicators fade-up delay-4">
+                <div class="trust-item"><i data-lucide="shield-check"></i> 2 Años de Garantía</div>
+                <div class="trust-item"><i data-lucide="file-text"></i> Título de Propiedad</div>
+                <div class="trust-item"><i data-lucide="settings"></i> Componentes Shimano</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust / Features Section -->
+    <section id="beneficios" class="features section">
+        <div class="container section-header text-center fade-in-section">
+            <h2 class="section-title">¿Por qué elegir Corrente?</h2>
+            <p class="section-subtitle">No somos solo otra marca, somos fabricantes dedicados a entregarte lo mejor.</p>
+        </div>
+        
+        <div class="container features-grid">
+            <div class="feature-card fade-in-section">
+                <div class="feature-icon bg-red">
+                    <i data-lucide="shield"></i>
+                </div>
+                <h3>Garantía Única</h3>
+                <p>Respaldamos nuestra calidad. Somos la única marca en Venezuela que ofrece 2 años completos de garantía directa de fábrica.</p>
+            </div>
+            
+            <div class="feature-card fade-in-section delay-1">
+                <div class="feature-icon bg-yellow">
+                    <i data-lucide="file-badge-2"></i>
+                </div>
+                <h3>Seguridad Legal</h3>
+                <p>Todas nuestras bicicletas incluyen un Título de Propiedad validado. Tu inversión siempre estará respaldada y segura.</p>
+            </div>
+            
+            <div class="feature-card fade-in-section delay-2">
+                <div class="feature-icon bg-dark">
+                    <i data-lucide="cog"></i>
+                </div>
+                <h3>Calidad Superior</h3>
+                <p>Equipadas con componentes de transmisión Shimano Tourney originales, garantizando cambios precisos y larga durabilidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="modelos" class="catalog section bg-light">
+        <div class="container section-header fade-in-section">
+            <div class="header-flex">
+                <div>
+                    <h2 class="section-title">Nuestro Catálogo Exclusivo</h2>
+                    <p class="section-subtitle">Desde aventuras extremas hasta paseos urbanos. Encuentra tu compañera ideal.</p>
+                </div>
+                <div class="catalog-filters">
+                    <button class="filter-btn active">Todos</button>
+                    <button class="filter-btn">Montaña</button>
+                    <button class="filter-btn">Urbana</button>
+                    <button class="filter-btn">Infantil</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container catalog-grid">
+            <!-- Product 1 -->
+            <div class="product-card fade-in-section">
+                <div class="product-badge">Top Ventas</div>
+                <div class="product-image">
+                    <img src="https://mayor.bicicletascorrente.com/wp-content/uploads/2025/10/Gran-Sabana-Rojo.webp" alt="Gran Sabana">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm btn-action"><i data-lucide="shopping-cart"></i> Agregar</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Montaña (MTB)</div>
+                    <h3 class="product-title">Gran Sabana</h3>
+                    <div class="product-features">
+                        <span><i data-lucide="check-circle-2"></i> Shimano Tourney</span>
+                        <span><i data-lucide="check-circle-2"></i> Suspensión delantera</span>
+                    </div>
+                    <div class="product-price-row">
+                        <div class="price-container">
+                            <span class="price">Consultar</span>
+                            <span class="finance-tag text-xs"><i data-lucide="zap"></i> FICO Disponible</span>
+                        </div>
+                        <div class="color-options">
+                            <div class="color-swatch bg-red" title="Rojo"></div>
+                            <div class="color-swatch bg-black" title="Negro"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card fade-in-section delay-1">
+                <div class="product-image">
+                    <img src="https://mayor.bicicletascorrente.com/wp-content/uploads/2025/10/Canaima-City-Man-Negro.webp" alt="Canaima City Man (26'')">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm btn-action"><i data-lucide="shopping-cart"></i> Agregar</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Urbana (26")</div>
+                    <h3 class="product-title">Canaima City Man</h3>
+                    <div class="product-features">
+                        <span><i data-lucide="check-circle-2"></i> Diseño ergonómico</span>
+                        <span><i data-lucide="check-circle-2"></i> Ideal para ciudad</span>
+                    </div>
+                    <div class="product-price-row">
+                        <div class="price-container">
+                            <span class="price">Consultar</span>
+                            <span class="finance-tag text-xs"><i data-lucide="zap"></i> FICO Disponible</span>
+                        </div>
+                        <div class="color-options">
+                            <div class="color-swatch bg-black" title="Negro"></div>
+                            <div class="color-swatch bg-blue" title="Azul"></div>
+                            <div class="color-swatch bg-red" title="Rojo"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card fade-in-section delay-2">
+                <div class="product-image">
+                    <img src="https://mayor.bicicletascorrente.com/wp-content/uploads/2025/10/Canaima-City-Lady-Rosada.webp" alt="Canaima City Lady (26'')">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm btn-action"><i data-lucide="shopping-cart"></i> Agregar</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Urbana (26")</div>
+                    <h3 class="product-title">Canaima City Lady</h3>
+                    <div class="product-features">
+                        <span><i data-lucide="check-circle-2"></i> Cuadro Step-through</span>
+                        <span><i data-lucide="check-circle-2"></i> Asiento confort</span>
+                    </div>
+                    <div class="product-price-row">
+                        <div class="price-container">
+                            <span class="price">Consultar</span>
+                            <span class="finance-tag text-xs"><i data-lucide="zap"></i> FICO Disponible</span>
+                        </div>
+                        <div class="color-options">
+                            <div class="color-swatch bg-pink" title="Rosada"></div>
+                            <div class="color-swatch bg-white" title="Blanco"></div>
+                            <div class="color-swatch bg-purple" title="Morado"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card fade-in-section">
+                <div class="product-image">
+                    <img src="https://mayor.bicicletascorrente.com/wp-content/uploads/2025/10/Neveri-Blanco-Rosado.webp" alt="Neverí">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm btn-action"><i data-lucide="shopping-cart"></i> Agregar</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Urbana Híbrida</div>
+                    <h3 class="product-title">Bicicleta Neverí</h3>
+                    <div class="product-features">
+                        <span><i data-lucide="check-circle-2"></i> Versátil y ligera</span>
+                    </div>
+                    <div class="product-price-row">
+                        <div class="price-container">
+                            <span class="price">Consultar</span>
+                        </div>
+                        <div class="color-options">
+                            <div class="color-swatch bg-white" title="Blanco-Rosado"></div>
+                            <div class="color-swatch bg-blue" title="Blanco-Azul"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card fade-in-section delay-1">
+                <div class="product-image">
+                    <img src="https://mayor.bicicletascorrente.com/wp-content/uploads/2025/10/Caroni-Blanco-Naranja.webp" alt="Caroní (16'')">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm btn-action"><i data-lucide="shopping-cart"></i> Agregar</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Infantil (16")</div>
+                    <h3 class="product-title">Bicicleta Caroní</h3>
+                    <div class="product-features">
+                        <span><i data-lucide="check-circle-2"></i> Máxima seguridad</span>
+                        <span><i data-lucide="check-circle-2"></i> Ruedines de apoyo</span>
+                    </div>
+                    <div class="product-price-row">
+                        <div class="price-container">
+                            <span class="price">Consultar</span>
+                        </div>
+                        <div class="color-options">
+                            <div class="color-swatch bg-orange" title="Blanco-Naranja"></div>
+                            <div class="color-swatch bg-blue" title="Blanco-Azul"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Product 6 -->
+            <div class="product-card fade-in-section delay-2">
+                <div class="product-image">
+                    <img src="https://mayor.bicicletascorrente.com/wp-content/uploads/2025/03/De-Carga.webp" alt="De Carga">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary btn-sm btn-action"><i data-lucide="shopping-cart"></i> Agregar</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Comercial / Delivery</div>
+                    <h3 class="product-title">Modelo Carga</h3>
+                    <div class="product-features">
+                        <span><i data-lucide="check-circle-2"></i> Parrilla extrafuerte</span>
+                        <span><i data-lucide="check-circle-2"></i> Ideal para trabajos</span>
+                    </div>
+                    <div class="product-price-row">
+                        <div class="price-container">
+                            <span class="price">Consultar</span>
+                        </div>
+                        <div class="color-options">
+                            <div class="color-swatch bg-yellow" title="Amarillo/Negro"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="text-center" style="margin-top: 3rem;">
+            <a href="#contacto" class="btn btn-outline text-dark btn-lg">Descargar Catálogo Completo (PDF)</a>
+        </div>
+    </section>
+
+    <!-- Financing CTA -->
+    <section id="financiamiento" class="finance-section section">
+        <div class="container finance-container fade-in-section">
+            <div class="finance-content">
+                <h2 class="text-white">Facilidad de pago, sin complicaciones.</h2>
+                <p class="text-white">Con nuestro programa <strong>Financiamiento Corrente (FICO)</strong> o nuestra alianza con <strong>Cashea</strong>, paga tu bicicleta en cuotas sin descapitalizarte.</p>
+                <div class="finance-logos">
+                    <span class="badge badge-light">FICO (Nómina)</span>
+                    <span class="badge badge-light">Cashea</span>
+                </div>
+                <a href="#contacto" class="btn btn-white btn-lg mt-4">Consultar Requisitos</a>
+            </div>
+            <div class="finance-image glass-effect">
+                <h3>Calculadora de Cuotas (Demo)</h3>
+                <div class="calc-row">
+                    <span>Precio Bicicleta:</span>
+                    <strong>$200</strong>
+                </div>
+                <div class="calc-row">
+                    <span>Inicial (Min):</span>
+                    <strong>$80</strong>
+                </div>
+                <div class="divider"></div>
+                <div class="calc-row total">
+                    <span>4 Cuotas Quincenales de: </span>
+                    <strong class="text-highlight">$30</strong>
+                </div>
+                <p class="text-xs text-center mt-3 opacity-70">*Valores referenciales. Sujeto a aprobación crediticia y modelo.*</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="https://tienda.bicicletascorrente.com/wp-content/uploads/2024/12/Logo-Landing-600x101.webp" alt="Corrente Logo" class="footer-logo">
+                <p>Las mejores bicicletas fabricadas en Venezuela. Calidad, garantía y diseño excepcional.</p>
+                <h4 class="slogan-footer text-highlight">SI ES CORRENTE ¡ES BUENA!</h4>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#modelos">Catálogo</a></li>
+                    <li><a href="#financiamiento">Financiamiento FICO</a></li>
+                    <li><a href="https://mayor.bicicletascorrente.com" target="_blank">Ventas al Mayor</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h3>Contacto</h3>
+                <p><i data-lucide="phone"></i> +58 414-0533393</p>
+                <p><i data-lucide="mail"></i> ventas@bicicletascorrente.com</p>
+                <div class="social-links mt-3">
+                    <a href="#" class="social-icon"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="social-icon"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center text-xs opacity-70">
+                <p>Copyright © 2026 | Productora CB C.A | RIF: J-40222981-0 | Demo de Alta Conversión</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Init JS -->
+    <script src="./script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>
